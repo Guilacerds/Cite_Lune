@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout | LUNE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checkout/checkout.css">
+</head>
+
+<body>
+
+<section class="checkout-container">
+
+  <!-- FORMULÁRIO -->
+  <div class="checkout-form">
+
+    <h2>Finalizar Compra</h2>
+
+    <div class="secao">
+      <h3>Dados do Cliente</h3>
+      <input type="text" id="nome" placeholder="Nome completo">
+      <input type="email" id="email" placeholder="E-mail">
+    </div>
+
+    <div class="secao">
+      <h3>Endereço de Entrega</h3>
+      <input type="text" id="endereco" placeholder="Endereço">
+      <input type="text" id="numero" placeholder="Número">
+      <input type="text" id="cidade" placeholder="Cidade">
+    </div>
+
+    <div class="secao">
+      <h3>Forma de Pagamento</h3>
+      <div class="pagamento-opcoes">
+        <button type="button">Pix</button>
+        <button type="button">Cartão</button>
+      </div>
+    </div>
+
+    <button class="btn-confirmar" onclick="finalizarPedido()">
+      Confirmar Pedido
+    </button>
+
+  </div>
+
+  <!-- RESUMO -->
+  <div class="checkout-resumo">
+    <h3>Resumo</h3>
+
+    <div class="resumo-item">
+      <span>Produto</span>
+      <strong id="resumo-produto">LUNE Classic</strong>
+    </div>
+
+    <div class="resumo-item">
+      <span>Valor</span>
+      <strong id="resumo-preco">R$ 189,90</strong>
+    </div>
+
+    <div class="resumo-total">
+      <span>Total</span>
+      <strong id="resumo-total">R$ 189,90</strong>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

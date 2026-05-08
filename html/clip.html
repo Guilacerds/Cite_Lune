@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clips - LUNE Eyewear</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/clip.css">
+
+<style>
+
+/* ===== CLIPS ===== */
+
+.pagina-clips{
+padding:100px 10%;
+text-align:center;
+}
+
+.pagina-clips h1{
+font-size:36px;
+margin-bottom:50px;
+}
+
+.grid-clips{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+gap:30px;
+}
+
+.clip{
+background:#000;
+border-radius:8px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.clip:hover{
+transform:scale(1.03);
+}
+
+.clip video{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.clip-info{
+padding:15px;
+background:#fff;
+}
+
+.clip-info h3{
+margin-bottom:5px;
+}
+
+.clip-info p{
+color:#8FA37F;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.clip-info button{
+width:100%;
+padding:10px;
+background:#0D0D0D;
+color:#F2EFEA;
+border:none;
+cursor:pointer;
+}
+
+.clip-info button:hover{
+background:#A8B89A;
+color:#0D0D0D;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+<a href="index.html">LUNE</a>
+</div>
+
+<nav class="menu">
+<a href="oculos.html">Óculos</a>
+<a href="clip.html">LUNE Clip</a>
+<a href="combos.html">Combos</a>
+<a href="contato.html">Contato</a>
+</nav>
+
+<div class="header-icons">
+
+<div id="usuario"></div>
+
+<a href="checkout.html" class="carrinho">
+🛒 <span id="contador-carrinho">0</span>
+</a>
+
+</div>
+
+</header>
+
+
+<section class="pagina-clips">
+
+<h1>Clips LUNE</h1>
+
+<div class="grid-clips">
+
+<!-- CLIP 1 -->
+<div class="clip">
+  <video src="videos/clip1.mp4" autoplay muted loop></video>
+
+  <div class="clip-info">
+    <h3>LUNE Classic</h3>
+    <p>R$ 189,90</p>
+    <button onclick="verProduto('LUNE Classic',189.90,'img/modelo1.jpg')">
+      Ver Produto
+    </button>
+  </div>
+</div>
+
+<!-- CLIP 2 -->
+<div class="clip">
+  <video src="videos/clip2.mp4" autoplay muted loop></video>
+
+  <div class="clip-info">
+    <h3>LUNE Urban</h3>
+    <p>R$ 219,90</p>
+    <button onclick="verProduto('LUNE Urban',219.90,'img/modelo2.jpg')">
+      Ver Produto
+    </button>
+  </div>
+</div>
+
+<!-- CLIP 3 -->
+<div class="clip">
+  <video src="videos/clip3.mp4" autoplay muted loop></video>
+
+  <div class="clip-info">
+    <h3>LUNE Premium</h3>
+    <p>R$ 259,90</p>
+    <button onclick="verProduto('LUNE Premium',259.90,'img/modelo3.jpg')">
+      Ver Produto
+    </button>
+  </div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 LUNE Eyewear</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

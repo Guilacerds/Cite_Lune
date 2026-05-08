@@ -1,0 +1,60 @@
+/* ===== HEADER ===== */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+background:#0D0D0D;
+}
+
+.logo{
+font-size:24px;
+letter-spacing:5px;
+}
+
+.logo a{
+text-decoration:none;
+color:#F2EFEA;
+display:inline-block;
+transition:0.3s;
+}
+
+.logo a:hover{
+opacity:0.7;
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:#F2EFEA;
+font-size:14px;
+letter-spacing:2px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#A8B89A;
+}
+
+.header-icons{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.carrinho{
+text-decoration:none;
+font-size:18px;
+color:#F2EFEA;
+position:relative;
+}
+
+#contador-carrinho{
+background:#A8B89A;
+color:#0D0D0D;
+font-size:12px;
+padding:2px 6px;
+border-radius:50%;
+margin-left:4px;
+}

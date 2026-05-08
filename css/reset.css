@@ -1,0 +1,13 @@
+/* ===== RESET ===== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Playfair Display', serif;
+}
+
+body{
+background-color:#F2EFEA;
+color:#0D0D0D;
+}   

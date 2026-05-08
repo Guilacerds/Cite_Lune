@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Óculos - LUNE Eyewear</title>
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="/css/oculos.css">
+</head>
+<body>
+
+<header class="header">
+
+<div class="logo">
+<a href="index.html">LUNE</a>
+</div>
+
+<nav class="menu">
+<a href="oculos.html">Óculos</a>
+<a href="clip.html">LUNE Clip</a>
+<a href="combos.html">Combos</a>
+<a href="contato.html">Contato</a>
+</nav>
+
+<div class="header-icons">
+
+<div id="usuario"></div>
+
+<a href="checkout.html" class="carrinho">
+🛒 <span id="contador-carrinho">0</span>
+</a>
+
+</div>
+
+</header>
+
+<section class="pagina-produtos">
+  <h1>Óculos LUNE</h1>
+
+  <div class="grid-produtos">
+
+    <div class="card-produto">
+      <img src="img/modelo1.jpg">
+      <h3>LUNE Classic</h3>
+      <p>R$ 189,90</p>
+      <button onclick="verProduto('LUNE Classic',189.90,'img/modelo1.jpg')">
+Ver Produto
+</button>
+    </div>
+
+    <div class="card-produto">
+      <img src="img/modelo2.jpg">
+      <h3>LUNE Urban</h3>
+      <p>R$ 219,90</p>
+      <button onclick="verProduto('LUNE Urban',219.90,'img/modelo2.jpg')">
+Ver Produto
+</button>
+    </div>
+
+    <div class="card-produto">
+      <img src="img/modelo3.jpg">
+      <h3>LUNE Premium</h3>
+      <p>R$ 259,90</p>
+      <button onclick="verProduto('LUNE Urban',259.90,'img/modelo3.jpg')">
+Ver Produto
+</button>
+    </div>
+
+    <div class="card-produto">
+      <img src="img/modelo4.jpg">
+      <h3>LUNE Eclipse</h3>
+      <p>R$ 279,90</p>
+      <button onclick="verProduto('LUNE Urban',279.90,'img/modelo4.jpg')">
+Ver Produto
+</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 LUNE Eyewear</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

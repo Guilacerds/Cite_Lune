@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LUNE Eyewear</title>
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script src="js/auth.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+<a href="index.html">LUNE</a>
+</div>
+
+<nav class="menu">
+<a href="oculos.html">Óculos</a>
+<a href="clip.html">LUNE Clip</a>
+<a href="combos.html">Combos</a>
+<a href="contato.html">Contato</a>
+</nav>
+
+<div class="header-icons">
+
+<div id="usuario"></div>
+
+<a href="checkout.html" class="carrinho">
+🛒 <span id="contador-carrinho">0</span>
+</a>
+
+</div>
+
+</header>
+
+
+<section class="banner">
+  <h1>Elegância em cada detalhe</h1>
+  <p>Descubra sua nova visão com a LUNE</p>
+  <a href="oculos.html" class="btn">Ver Modelos</a>
+</section>
+
+
+<section class="destaques">
+
+<h2>Modelos em Destaque</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="img/modelo1.jpg" alt="LUNE Classic">
+<h3>LUNE Classic</h3>
+<p>R$ 189,90</p>
+
+<button onclick="verProduto('LUNE Classic',189.90,'img/modelo1.jpg')">
+Ver Detalhes
+</button>
+</div>
+
+
+<div class="card">
+<img src="img/modelo2.jpg" alt="LUNE Urban">
+<h3>LUNE Urban</h3>
+<p>R$ 219,90</p>
+
+<button onclick="verProduto('LUNE Urban',219.90,'img/modelo2.jpg')">
+Ver Detalhes
+</button>
+</div>
+
+
+<div class="card">
+<img src="img/modelo3.jpg" alt="LUNE Premium">
+<h3>LUNE Premium</h3>
+<p>R$ 259,90</p>
+
+<button onclick="verProduto('LUNE Premium',259.90,'img/modelo3.jpg')">
+Ver Detalhes
+</button>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="combo">
+
+<h2>Combo Especial</h2>
+<p>Óculos + LUNE Clip</p>
+
+<p class="preco">R$ 329,90</p>
+
+<button onclick="verProduto('Combo LUNE',329.90,'img/combo.jpg')">
+Ver Detalhes
+</button>
+
+</section>
+
+
+<section class="sobre">
+
+<h2>Sobre a LUNE</h2>
+
+<p>
+A LUNE nasceu com o propósito de unir estilo, conforto e inovação.
+Cada detalhe é pensado para quem busca sofisticação no dia a dia.
+</p>
+
+</section>
+
+
+<footer>
+<p>© 2026 LUNE Eyewear</p>
+</footer>
+
+
+<script src="/js/script.js"></script>
+
+<script>
+
+window.onload = function(){
+
+if(estaLogado()){
+document.getElementById("usuario").innerHTML =
+'<button onclick="logout()">Logout</button>';
+}else{
+document.getElementById("usuario").innerHTML =
+'<a href="login.html">Login</a>';
+}
+
+}
+
+</script>
+
+</body>
+</html>
